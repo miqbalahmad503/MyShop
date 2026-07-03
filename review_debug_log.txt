@@ -1,0 +1,30 @@
+========================================
+2026-05-25 07:34:58
+POST Data: Array
+(
+    [product_id] => 18
+    [rating] => 5
+)
+
+Session User ID: 5
+User ID: 5
+Product ID: 18
+Rating: 5
+Review Text: 
+Already Reviewed: NO
+SUCCESS: Review inserted! Affected rows: 1
+========================================
+2026-05-25 07:38:33
+POST Data: Array
+(
+    [product_id] => 18
+    [rating] => 4
+)
+
+Session User ID: 6
+User ID: 6
+Product ID: 18
+Rating: 4
+Review Text: 
+Already Reviewed: NO
+SUCCESS: Review inserted! Affected rows: 1

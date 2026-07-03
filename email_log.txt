@@ -1,0 +1,816 @@
+========================================
+Date: 2026-05-09 12:03:53
+To: admin123@gmail.com
+Subject: Order Confirmed #19 - MyShop
+Message: 
+    
+    
+    
+        
+        
+            body { font-family: Arial, sans-serif; background: #f4f4f4; margin: 0; padding: 20px; }
+            .email-container { max-width: 600px; margin: 0 auto; background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+            .email-header { background: #4f46e5; color: white; padding: 25px; text-align: center; }
+            .email-header h2 { margin: 0; font-size: 1.5rem; }
+            .email-body { padding: 30px; color: #333; line-height: 1.6; }
+            .email-footer { background: #f8f9fa; padding: 20px; text-align: center; font-size: 0.8rem; color: #777; border-top: 1px solid #eee; }
+            .btn { display: inline-block; background: #4f46e5; color: white; padding: 12px 30px; text-decoration: none; border-radius: 5px; font-weight: bold; margin: 15px 0; }
+            .highlight { background: #fef3c7; padding: 15px; border-radius: 5px; margin: 15px 0; border-left: 4px solid #f59e0b; }
+        
+    
+    
+        
+            
+                🛍️ MyShop
+            
+            
+                🎉 Order Confirmed!
+                
+        Dear qwe,
+        Thank you for your order! Your order has been confirmed.
+        
+        
+            Order ID: #19
+            Total Amount: Rs 56,000.00
+            Payment Method: Cash on Delivery
+        
+        
+        You can track your order status by clicking the button below:
+        
+            📋 View Order
+        
+        
+        We will notify you when your order status changes.
+        If you have any questions, contact us at support@myshop.com
+    
+            
+            
+                © 2026 MyShop. All rights reserved.
+                This is an automated email. Please do not reply directly.
+            
+        
+    
+    
+========================================
+
+========================================
+Date: 2026-05-09 12:06:58
+To: admin1234@gmail.com
+Subject: Welcome to MyShop! 🎉
+Message: 
+    
+    
+    
+        
+        
+            body { font-family: Arial, sans-serif; background: #f4f4f4; margin: 0; padding: 20px; }
+            .email-container { max-width: 600px; margin: 0 auto; background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+            .email-header { background: #4f46e5; color: white; padding: 25px; text-align: center; }
+            .email-header h2 { margin: 0; font-size: 1.5rem; }
+            .email-body { padding: 30px; color: #333; line-height: 1.6; }
+            .email-footer { background: #f8f9fa; padding: 20px; text-align: center; font-size: 0.8rem; color: #777; border-top: 1px solid #eee; }
+            .btn { display: inline-block; background: #4f46e5; color: white; padding: 12px 30px; text-decoration: none; border-radius: 5px; font-weight: bold; margin: 15px 0; }
+            .highlight { background: #fef3c7; padding: 15px; border-radius: 5px; margin: 15px 0; border-left: 4px solid #f59e0b; }
+        
+    
+    
+        
+            
+                🛍️ MyShop
+            
+            
+                Welcome to MyShop!
+                
+        Dear Muhammad Iqbal,
+        Welcome to MyShop! 🎉
+        We're excited to have you on board. Start shopping and discover amazing products at the best prices.
+        
+        
+            🛍️ Start Shopping
+        
+        
+        What you get:
+        
+            ✅ Free shipping on orders above Rs 1000
+            ✅ Secure payment options
+            ✅ 7-day easy returns
+            ✅ 24/7 customer support
+        
+        
+        Happy Shopping! 🛒
+    
+            
+            
+                © 2026 MyShop. All rights reserved.
+                This is an automated email. Please do not reply directly.
+            
+        
+    
+    
+========================================
+
+========================================
+Date: 2026-05-11 12:30:21
+To: admin123@gmail.com
+Subject: Order Confirmed #20 - MyShop
+Message: 
+    
+    
+    
+        
+        
+            body { font-family: Arial, sans-serif; background: #f4f4f4; margin: 0; padding: 20px; }
+            .email-container { max-width: 600px; margin: 0 auto; background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+            .email-header { background: #4f46e5; color: white; padding: 25px; text-align: center; }
+            .email-header h2 { margin: 0; font-size: 1.5rem; }
+            .email-body { padding: 30px; color: #333; line-height: 1.6; }
+            .email-footer { background: #f8f9fa; padding: 20px; text-align: center; font-size: 0.8rem; color: #777; border-top: 1px solid #eee; }
+            .btn { display: inline-block; background: #4f46e5; color: white; padding: 12px 30px; text-decoration: none; border-radius: 5px; font-weight: bold; margin: 15px 0; }
+            .highlight { background: #fef3c7; padding: 15px; border-radius: 5px; margin: 15px 0; border-left: 4px solid #f59e0b; }
+        
+    
+    
+        
+            
+                🛍️ MyShop
+            
+            
+                🎉 Order Confirmed!
+                
+        Dear Ali Zain,
+        Thank you for your order! Your order has been confirmed.
+        
+        
+            Order ID: #20
+            Total Amount: Rs 10,797.00
+            Payment Method: JazzCash
+        
+        
+        You can track your order status by clicking the button below:
+        
+            📋 View Order
+        
+        
+        We will notify you when your order status changes.
+        If you have any questions, contact us at support@myshop.com
+    
+            
+            
+                © 2026 MyShop. All rights reserved.
+                This is an automated email. Please do not reply directly.
+            
+        
+    
+    
+========================================
+
+========================================
+Date: 2026-05-13 11:22:12
+To: admin123@gmail.com
+Subject: Order Confirmed #21 - MyShop
+Message: 
+    
+    
+    
+        
+        
+            body { font-family: Arial, sans-serif; background: #f4f4f4; margin: 0; padding: 20px; }
+            .email-container { max-width: 600px; margin: 0 auto; background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+            .email-header { background: #4f46e5; color: white; padding: 25px; text-align: center; }
+            .email-header h2 { margin: 0; font-size: 1.5rem; }
+            .email-body { padding: 30px; color: #333; line-height: 1.6; }
+            .email-footer { background: #f8f9fa; padding: 20px; text-align: center; font-size: 0.8rem; color: #777; border-top: 1px solid #eee; }
+            .btn { display: inline-block; background: #4f46e5; color: white; padding: 12px 30px; text-decoration: none; border-radius: 5px; font-weight: bold; margin: 15px 0; }
+            .highlight { background: #fef3c7; padding: 15px; border-radius: 5px; margin: 15px 0; border-left: 4px solid #f59e0b; }
+        
+    
+    
+        
+            
+                🛍️ MyShop
+            
+            
+                🎉 Order Confirmed!
+                
+        Dear Ali Zain,
+        Thank you for your order! Your order has been confirmed.
+        
+        
+            Order ID: #21
+            Total Amount: Rs 3,599.00
+            Payment Method: EasyPaisa
+        
+        
+        You can track your order status by clicking the button below:
+        
+            📋 View Order
+        
+        
+        We will notify you when your order status changes.
+        If you have any questions, contact us at support@myshop.com
+    
+            
+            
+                © 2026 MyShop. All rights reserved.
+                This is an automated email. Please do not reply directly.
+            
+        
+    
+    
+========================================
+
+========================================
+Date: 2026-05-22 08:21:52
+To: admin123@gmail.com
+Subject: Order #21 - Delivered - MyShop
+Message: 
+    
+    
+    
+        
+        
+            body { font-family: Arial, sans-serif; background: #f4f4f4; margin: 0; padding: 20px; }
+            .email-container { max-width: 600px; margin: 0 auto; background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+            .email-header { background: #4f46e5; color: white; padding: 25px; text-align: center; }
+            .email-header h2 { margin: 0; font-size: 1.5rem; }
+            .email-body { padding: 30px; color: #333; line-height: 1.6; }
+            .email-footer { background: #f8f9fa; padding: 20px; text-align: center; font-size: 0.8rem; color: #777; border-top: 1px solid #eee; }
+            .btn { display: inline-block; background: #4f46e5; color: white; padding: 12px 30px; text-decoration: none; border-radius: 5px; font-weight: bold; margin: 15px 0; }
+            .highlight { background: #fef3c7; padding: 15px; border-radius: 5px; margin: 15px 0; border-left: 4px solid #f59e0b; }
+        
+    
+    
+        
+            
+                🛍️ MyShop
+            
+            
+                ✅ Order Status Updated
+                
+        Dear Ali Zain,
+        Your order status has been updated.
+        
+        
+            Order ID: #21
+            New Status: ✅ Delivered
+        
+        
+        
+            📋 View Order
+        
+        
+        Thank you for shopping with us!
+    
+            
+            
+                © 2026 MyShop. All rights reserved.
+                This is an automated email. Please do not reply directly.
+            
+        
+    
+    
+========================================
+
+========================================
+Date: 2026-05-22 08:22:03
+To: admin123@gmail.com
+Subject: Order #20 - Delivered - MyShop
+Message: 
+    
+    
+    
+        
+        
+            body { font-family: Arial, sans-serif; background: #f4f4f4; margin: 0; padding: 20px; }
+            .email-container { max-width: 600px; margin: 0 auto; background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+            .email-header { background: #4f46e5; color: white; padding: 25px; text-align: center; }
+            .email-header h2 { margin: 0; font-size: 1.5rem; }
+            .email-body { padding: 30px; color: #333; line-height: 1.6; }
+            .email-footer { background: #f8f9fa; padding: 20px; text-align: center; font-size: 0.8rem; color: #777; border-top: 1px solid #eee; }
+            .btn { display: inline-block; background: #4f46e5; color: white; padding: 12px 30px; text-decoration: none; border-radius: 5px; font-weight: bold; margin: 15px 0; }
+            .highlight { background: #fef3c7; padding: 15px; border-radius: 5px; margin: 15px 0; border-left: 4px solid #f59e0b; }
+        
+    
+    
+        
+            
+                🛍️ MyShop
+            
+            
+                ✅ Order Status Updated
+                
+        Dear Ali Zain,
+        Your order status has been updated.
+        
+        
+            Order ID: #20
+            New Status: ✅ Delivered
+        
+        
+        
+            📋 View Order
+        
+        
+        Thank you for shopping with us!
+    
+            
+            
+                © 2026 MyShop. All rights reserved.
+                This is an automated email. Please do not reply directly.
+            
+        
+    
+    
+========================================
+
+========================================
+Date: 2026-05-22 19:40:31
+To: miqbalahmad503@gmail.com
+Subject: Order Confirmed #22 - MyShop
+Message: 
+    
+    
+    
+        
+        
+            body { font-family: Arial, sans-serif; background: #f4f4f4; margin: 0; padding: 20px; }
+            .email-container { max-width: 600px; margin: 0 auto; background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+            .email-header { background: #4f46e5; color: white; padding: 25px; text-align: center; }
+            .email-header h2 { margin: 0; font-size: 1.5rem; }
+            .email-body { padding: 30px; color: #333; line-height: 1.6; }
+            .email-footer { background: #f8f9fa; padding: 20px; text-align: center; font-size: 0.8rem; color: #777; border-top: 1px solid #eee; }
+            .btn { display: inline-block; background: #4f46e5; color: white; padding: 12px 30px; text-decoration: none; border-radius: 5px; font-weight: bold; margin: 15px 0; }
+            .highlight { background: #fef3c7; padding: 15px; border-radius: 5px; margin: 15px 0; border-left: 4px solid #f59e0b; }
+        
+    
+    
+        
+            
+                🛍️ MyShop
+            
+            
+                🎉 Order Confirmed!
+                
+        Dear Iqbal 5060,
+        Thank you for your order! Your order has been confirmed.
+        
+        
+            Order ID: #22
+            Total Amount: Rs 56,000.00
+            Payment Method: JazzCash
+        
+        
+        You can track your order status by clicking the button below:
+        
+            📋 View Order
+        
+        
+        We will notify you when your order status changes.
+        If you have any questions, contact us at support@myshop.com
+    
+            
+            
+                © 2026 MyShop. All rights reserved.
+                This is an automated email. Please do not reply directly.
+            
+        
+    
+    
+========================================
+
+========================================
+Date: 2026-05-22 19:42:24
+To: miqbalahmad503@gmail.com
+Subject: Order #22 - Delivered - MyShop
+Message: 
+    
+    
+    
+        
+        
+            body { font-family: Arial, sans-serif; background: #f4f4f4; margin: 0; padding: 20px; }
+            .email-container { max-width: 600px; margin: 0 auto; background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+            .email-header { background: #4f46e5; color: white; padding: 25px; text-align: center; }
+            .email-header h2 { margin: 0; font-size: 1.5rem; }
+            .email-body { padding: 30px; color: #333; line-height: 1.6; }
+            .email-footer { background: #f8f9fa; padding: 20px; text-align: center; font-size: 0.8rem; color: #777; border-top: 1px solid #eee; }
+            .btn { display: inline-block; background: #4f46e5; color: white; padding: 12px 30px; text-decoration: none; border-radius: 5px; font-weight: bold; margin: 15px 0; }
+            .highlight { background: #fef3c7; padding: 15px; border-radius: 5px; margin: 15px 0; border-left: 4px solid #f59e0b; }
+        
+    
+    
+        
+            
+                🛍️ MyShop
+            
+            
+                ✅ Order Status Updated
+                
+        Dear Iqbal 5060,
+        Your order status has been updated.
+        
+        
+            Order ID: #22
+            New Status: ✅ Delivered
+        
+        
+        
+            📋 View Order
+        
+        
+        Thank you for shopping with us!
+    
+            
+            
+                © 2026 MyShop. All rights reserved.
+                This is an automated email. Please do not reply directly.
+            
+        
+    
+    
+========================================
+
+========================================
+Date: 2026-05-22 19:43:26
+To: miqbalahmad503@gmail.com
+Subject: Password Reset - MyShop
+Message: 
+    
+    
+    
+        
+        
+            body { font-family: Arial, sans-serif; background: #f4f4f4; margin: 0; padding: 20px; }
+            .email-container { max-width: 600px; margin: 0 auto; background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+            .email-header { background: #4f46e5; color: white; padding: 25px; text-align: center; }
+            .email-header h2 { margin: 0; font-size: 1.5rem; }
+            .email-body { padding: 30px; color: #333; line-height: 1.6; }
+            .email-footer { background: #f8f9fa; padding: 20px; text-align: center; font-size: 0.8rem; color: #777; border-top: 1px solid #eee; }
+            .btn { display: inline-block; background: #4f46e5; color: white; padding: 12px 30px; text-decoration: none; border-radius: 5px; font-weight: bold; margin: 15px 0; }
+            .highlight { background: #fef3c7; padding: 15px; border-radius: 5px; margin: 15px 0; border-left: 4px solid #f59e0b; }
+        
+    
+    
+        
+            
+                🛍️ MyShop
+            
+            
+                🔒 Reset Your Password
+                
+        Dear Iqbal 5060,
+        We received a request to reset your password.
+        
+        
+            🔒 Reset Password
+        
+        
+        
+            ⚠️ Important:
+            This link will expire in 1 hour.
+            If you didn't request this, ignore this email.
+        
+        
+        Or copy this link:
+        http://localhost/ecommerce/reset_password.php?token=5bb83bcf02420d16b6a94467c8276f8bb11384668609f8badaabea42b3f3e6ce
+    
+            
+            
+                © 2026 MyShop. All rights reserved.
+                This is an automated email. Please do not reply directly.
+            
+        
+    
+    
+========================================
+
+========================================
+Date: 2026-05-25 07:37:52
+To: admin123@gmail.com
+Subject: Order Confirmed #23 - MyShop
+Message: 
+    
+    
+    
+        
+        
+            body { font-family: Arial, sans-serif; background: #f4f4f4; margin: 0; padding: 20px; }
+            .email-container { max-width: 600px; margin: 0 auto; background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+            .email-header { background: #4f46e5; color: white; padding: 25px; text-align: center; }
+            .email-header h2 { margin: 0; font-size: 1.5rem; }
+            .email-body { padding: 30px; color: #333; line-height: 1.6; }
+            .email-footer { background: #f8f9fa; padding: 20px; text-align: center; font-size: 0.8rem; color: #777; border-top: 1px solid #eee; }
+            .btn { display: inline-block; background: #4f46e5; color: white; padding: 12px 30px; text-decoration: none; border-radius: 5px; font-weight: bold; margin: 15px 0; }
+            .highlight { background: #fef3c7; padding: 15px; border-radius: 5px; margin: 15px 0; border-left: 4px solid #f59e0b; }
+        
+    
+    
+        
+            
+                🛍️ MyShop
+            
+            
+                🎉 Order Confirmed!
+                
+        Dear Ali Zain,
+        Thank you for your order! Your order has been confirmed.
+        
+        
+            Order ID: #23
+            Total Amount: Rs 4,500.00
+            Payment Method: Cash on Delivery
+        
+        
+        You can track your order status by clicking the button below:
+        
+            📋 View Order
+        
+        
+        We will notify you when your order status changes.
+        If you have any questions, contact us at support@myshop.com
+    
+            
+            
+                © 2026 MyShop. All rights reserved.
+                This is an automated email. Please do not reply directly.
+            
+        
+    
+    
+========================================
+
+========================================
+Date: 2026-05-25 07:53:48
+To: admin123@gmail.com
+Subject: Order Confirmed #24 - MyShop
+Message: 
+    
+    
+    
+        
+        
+            body { font-family: Arial, sans-serif; background: #f4f4f4; margin: 0; padding: 20px; }
+            .email-container { max-width: 600px; margin: 0 auto; background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+            .email-header { background: #4f46e5; color: white; padding: 25px; text-align: center; }
+            .email-header h2 { margin: 0; font-size: 1.5rem; }
+            .email-body { padding: 30px; color: #333; line-height: 1.6; }
+            .email-footer { background: #f8f9fa; padding: 20px; text-align: center; font-size: 0.8rem; color: #777; border-top: 1px solid #eee; }
+            .btn { display: inline-block; background: #4f46e5; color: white; padding: 12px 30px; text-decoration: none; border-radius: 5px; font-weight: bold; margin: 15px 0; }
+            .highlight { background: #fef3c7; padding: 15px; border-radius: 5px; margin: 15px 0; border-left: 4px solid #f59e0b; }
+        
+    
+    
+        
+            
+                🛍️ MyShop
+            
+            
+                🎉 Order Confirmed!
+                
+        Dear Ali Zain,
+        Thank you for your order! Your order has been confirmed.
+        
+        
+            Order ID: #24
+            Total Amount: Rs 4,275.00
+            Payment Method: EasyPaisa
+        
+        
+        You can track your order status by clicking the button below:
+        
+            📋 View Order
+        
+        
+        We will notify you when your order status changes.
+        If you have any questions, contact us at support@myshop.com
+    
+            
+            
+                © 2026 MyShop. All rights reserved.
+                This is an automated email. Please do not reply directly.
+            
+        
+    
+    
+========================================
+
+========================================
+Date: 2026-06-02 08:29:36
+To: admin123@gmail.com
+Subject: Order Confirmed #25 - MyShop
+Message: 
+    
+    
+    
+        
+        
+            body { font-family: Arial, sans-serif; background: #f4f4f4; margin: 0; padding: 20px; }
+            .email-container { max-width: 600px; margin: 0 auto; background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+            .email-header { background: #4f46e5; color: white; padding: 25px; text-align: center; }
+            .email-header h2 { margin: 0; font-size: 1.5rem; }
+            .email-body { padding: 30px; color: #333; line-height: 1.6; }
+            .email-footer { background: #f8f9fa; padding: 20px; text-align: center; font-size: 0.8rem; color: #777; border-top: 1px solid #eee; }
+            .btn { display: inline-block; background: #4f46e5; color: white; padding: 12px 30px; text-decoration: none; border-radius: 5px; font-weight: bold; margin: 15px 0; }
+            .highlight { background: #fef3c7; padding: 15px; border-radius: 5px; margin: 15px 0; border-left: 4px solid #f59e0b; }
+        
+    
+    
+        
+            
+                🛍️ MyShop
+            
+            
+                🎉 Order Confirmed!
+                
+        Dear Ali Zain,
+        Thank you for your order! Your order has been confirmed.
+        
+        
+            Order ID: #25
+            Total Amount: Rs 4,275.00
+            Payment Method: Cash on Delivery
+        
+        
+        You can track your order status by clicking the button below:
+        
+            📋 View Order
+        
+        
+        We will notify you when your order status changes.
+        If you have any questions, contact us at support@myshop.com
+    
+            
+            
+                © 2026 MyShop. All rights reserved.
+                This is an automated email. Please do not reply directly.
+            
+        
+    
+    
+========================================
+
+========================================
+Date: 2026-06-28 04:19:51
+To: admin123@gmail.com
+Subject: Order Confirmed #26 - MyShop
+Message: 
+    
+    
+    
+        
+        
+            body { font-family: Arial, sans-serif; background: #f4f4f4; margin: 0; padding: 20px; }
+            .email-container { max-width: 600px; margin: 0 auto; background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+            .email-header { background: #4f46e5; color: white; padding: 25px; text-align: center; }
+            .email-header h2 { margin: 0; font-size: 1.5rem; }
+            .email-body { padding: 30px; color: #333; line-height: 1.6; }
+            .email-footer { background: #f8f9fa; padding: 20px; text-align: center; font-size: 0.8rem; color: #777; border-top: 1px solid #eee; }
+            .btn { display: inline-block; background: #4f46e5; color: white; padding: 12px 30px; text-decoration: none; border-radius: 5px; font-weight: bold; margin: 15px 0; }
+            .highlight { background: #fef3c7; padding: 15px; border-radius: 5px; margin: 15px 0; border-left: 4px solid #f59e0b; }
+        
+    
+    
+        
+            
+                🛍️ MyShop
+            
+            
+                🎉 Order Confirmed!
+                
+        Dear Ali Zain,
+        Thank you for your order! Your order has been confirmed.
+        
+        
+            Order ID: #26
+            Total Amount: Rs 7,730.04
+            Payment Method: Cash on Delivery
+        
+        
+        You can track your order status by clicking the button below:
+        
+            📋 View Order
+        
+        
+        We will notify you when your order status changes.
+        If you have any questions, contact us at support@myshop.com
+    
+            
+            
+                © 2026 MyShop. All rights reserved.
+                This is an automated email. Please do not reply directly.
+            
+        
+    
+    
+========================================
+
+========================================
+Date: 2026-06-30 10:13:35
+To: admin123@gmail.com
+Subject: Order Confirmed #27 - MyShop
+Message: 
+    
+    
+    
+        
+        
+            body { font-family: Arial, sans-serif; background: #f4f4f4; margin: 0; padding: 20px; }
+            .email-container { max-width: 600px; margin: 0 auto; background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+            .email-header { background: #4f46e5; color: white; padding: 25px; text-align: center; }
+            .email-header h2 { margin: 0; font-size: 1.5rem; }
+            .email-body { padding: 30px; color: #333; line-height: 1.6; }
+            .email-footer { background: #f8f9fa; padding: 20px; text-align: center; font-size: 0.8rem; color: #777; border-top: 1px solid #eee; }
+            .btn { display: inline-block; background: #4f46e5; color: white; padding: 12px 30px; text-decoration: none; border-radius: 5px; font-weight: bold; margin: 15px 0; }
+            .highlight { background: #fef3c7; padding: 15px; border-radius: 5px; margin: 15px 0; border-left: 4px solid #f59e0b; }
+        
+    
+    
+        
+            
+                🛍️ MyShop
+            
+            
+                🎉 Order Confirmed!
+                
+        Dear Ali Zain,
+        Thank you for your order! Your order has been confirmed.
+        
+        
+            Order ID: #27
+            Total Amount: Rs 6,671.20
+            Payment Method: Cash on Delivery
+        
+        
+        You can track your order status by clicking the button below:
+        
+            📋 View Order
+        
+        
+        We will notify you when your order status changes.
+        If you have any questions, contact us at support@myshop.com
+    
+            
+            
+                © 2026 MyShop. All rights reserved.
+                This is an automated email. Please do not reply directly.
+            
+        
+    
+    
+========================================
+
+========================================
+Date: 2026-06-30 11:26:37
+To: admin123@gmail.com
+Subject: Order Confirmed #28 - MyShop
+Message: 
+    
+    
+    
+        
+        
+            body { font-family: Arial, sans-serif; background: #f4f4f4; margin: 0; padding: 20px; }
+            .email-container { max-width: 600px; margin: 0 auto; background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+            .email-header { background: #4f46e5; color: white; padding: 25px; text-align: center; }
+            .email-header h2 { margin: 0; font-size: 1.5rem; }
+            .email-body { padding: 30px; color: #333; line-height: 1.6; }
+            .email-footer { background: #f8f9fa; padding: 20px; text-align: center; font-size: 0.8rem; color: #777; border-top: 1px solid #eee; }
+            .btn { display: inline-block; background: #4f46e5; color: white; padding: 12px 30px; text-decoration: none; border-radius: 5px; font-weight: bold; margin: 15px 0; }
+            .highlight { background: #fef3c7; padding: 15px; border-radius: 5px; margin: 15px 0; border-left: 4px solid #f59e0b; }
+        
+    
+    
+        
+            
+                🛍️ MyShop
+            
+            
+                🎉 Order Confirmed!
+                
+        Dear Ali Zain,
+        Thank you for your order! Your order has been confirmed.
+        
+        
+            Order ID: #28
+            Total Amount: Rs 6,671.20
+            Payment Method: Bank Transfer
+        
+        
+        You can track your order status by clicking the button below:
+        
+            📋 View Order
+        
+        
+        We will notify you when your order status changes.
+        If you have any questions, contact us at support@myshop.com
+    
+            
+            
+                © 2026 MyShop. All rights reserved.
+                This is an automated email. Please do not reply directly.
+            
+        
+    
+    
+========================================
+
